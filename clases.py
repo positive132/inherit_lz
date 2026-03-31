@@ -7,7 +7,7 @@ class Square():
         self.side_size_a = side_size_a
     def draw(self):
         a = turtle.Turtle()
-        a.speed(3)
+        a.speed(10)
         a.pensize(self.border_width)
         a.color(self.color)
         a.penup()
